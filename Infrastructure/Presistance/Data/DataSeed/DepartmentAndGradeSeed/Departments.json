@@ -1,0 +1,18 @@
+[
+    {
+        "Name" : "D1",
+        "Description" : "Programming"
+    },
+    {
+        "Name" : "D2",
+        "Description" : "Sciences"
+    },
+    {
+        "Name" : "D3",
+        "Description" : "Maths"
+    },
+    {
+        "Name" : "D4",
+        "Description" : "Languages"
+    }
+]
