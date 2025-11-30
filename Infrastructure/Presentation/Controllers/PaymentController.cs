@@ -1,6 +1,8 @@
-﻿using Microsoft.AspNetCore.Mvc;
+﻿using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
 using ServicesAbstraction.Common;
 using ServicesAbstraction.Contracts;
+using Shared.DTOs.Auth;
 using Shared.DTOs.Payment;
 
 namespace Presentation.Controllers;
